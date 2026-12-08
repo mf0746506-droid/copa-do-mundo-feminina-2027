@@ -295,3 +295,55 @@ footer a {
   object-fit: cover;
   border-radius: 16px;
 }
+.brasil {
+  border: 2px solid #009c3b;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.argentina {
+  border: 2px solid #75aadb;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+}
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: #f4f7f5;
+  margin: 0;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.jogo {
+  background: white;
+  border: 2px solid #009c3b;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.jogo img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.brasil {
+  border-color: #009c3b;
+}
+
+.argentina {
+  border-color: #75aadb;
+}
