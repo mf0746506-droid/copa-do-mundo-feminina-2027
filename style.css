@@ -338,7 +338,7 @@ main {
   height: 160px;
   object-fit: cover;
   border-radius: 8px;
-}
+} 
 
 .brasil {
   border-color: #009c3b;
@@ -346,4 +346,40 @@ main {
 
 .argentina {
   border-color: #75aadb;
+}
+.grade .jogo {
+  margin: 0;
+}
+
+.jogo .bandeira {
+  object-fit: contain;
+  height: 120px;
+}
+
+.brasil    { border-color: #009c3b; }
+.argentina { border-color: #75aadb; }
+.colombia  { border-color: #fcd116; }
+.eua       { border-color: #3c3b6e; }
+.espanha   { border-color: #f1bf00; }
+.japao     { border-color: #bc002d; }
+
+.confronto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.confronto .bandeira {
+  width: 40%;
+  height: 70px;
+}
+
+.confronto span {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.jogo h2, .jogo p {
+  text-align: center;
 }
