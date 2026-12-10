@@ -434,3 +434,100 @@ header nav a:hover {
 header {
   background: #009c3b;
 }
+/* ===== Contagem regressiva — cores da seleção ===== */
+:root {
+  --br-verde: #009c3b;
+  --br-verde-escuro: #006b2a;
+  --br-amarelo: #ffdf00;
+  --br-azul: #002776;
+}
+
+#contagem {
+  background: var(--br-verde);
+  padding: 48px 16px;
+  text-align: center;
+  border-top: 6px solid var(--br-amarelo);
+  border-bottom: 6px solid var(--br-azul);
+}
+
+#contagem h2 {
+  color: var(--br-amarelo);
+}
+
+#contagem [aria-live] {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* cada caixinha */
+#contagem [aria-live] > div {
+  background: var(--br-amarelo);
+  border: 3px solid var(--br-azul);
+  border-radius: 12px;
+  min-width: 110px;
+  padding: 16px 12px;
+  box-shadow: 0 4px 0 var(--br-azul);
+}
+
+/* número */
+#contagem [aria-live] > div span:first-child {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--br-azul);
+}
+
+/* legenda (dias, horas...) */
+#contagem [aria-live] > div span:last-child {
+  display: block;
+  font-weight: 600;
+  color: var(--br-verde-escuro);
+}
+
+/* "atualizados em tempo real" */
+#contagem > p {
+  color: #fff;
+  margin-top: 16px;
+}
+header button,
+.menu-toggle {
+  display: none;
+}
+/*remove o traço embaixo do nome do site*/
+nav a,
+nav a:hover,
+nav a:focus,
+nav a[aria-current] {
+  text-decoration: none;
+  border: none;
+  border-bottom: none;
+  box-shadow: none;
+  outline: none;
+}
+header > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo span {
+  line-height: 1.2;
+}
+.logo,
+.logo span {
+  color: #fff;
+}
+.bg-video {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none; /* o vídeo não captura cliques */
+}
